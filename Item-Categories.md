@@ -1,0 +1,10 @@
+* Weapon
+* Medical
+* Rations
+  * Hunger
+  * Hydration
+* Utilities
+* Tools
+* Misc
+  * Loot
+  * Junk
