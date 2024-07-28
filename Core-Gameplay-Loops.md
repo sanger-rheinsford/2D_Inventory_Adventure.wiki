@@ -1,14 +1,14 @@
 # Player Health
 Aspects of the player characters health the player has to maintain to live
-## Health
+## [Health](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Player#health)
 Health reflects the players overall physical wellness. Simple HP system.
 Bleeds pull directly from HP
-## Hunger
+## [Hunger](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Player#hunger)
 Hunger needs to be maintained, otherwise stat de-buffs will apply, gradually getting worse
 Ties in with Cooking system
-## Hydration
+## [Hydration](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Player#hydration)
 Hydration needs to be maintained, otherwise stat de-buffs will apply, gradually getting worse
-## Sleep
+## [Sleep](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Player#sleep)
 Sleep needs to be maintained, otherwise stat de-buffs will apply, gradually getting worse
 
 # Cooking
