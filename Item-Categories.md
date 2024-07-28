@@ -1,10 +1,18 @@
 # Weapon
 # Medical
+* Bleed Stops
+* Health Kits
+* Usables
 # Rations
-## Hunger
-## Hydration
+* Edible
+* Drinkable
 # Utilities
+* Fire Starting Kits
+* Cooking Stands
+* Cooking Grates
+* Water Containers
 # Tools
 # Misc
-## Loot
-## Junk
+Players can tag misc items as either junk or loot. Works like a favorite system.
+* Junk
+Test
