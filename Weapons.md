@@ -8,10 +8,10 @@
 * None
 # Planned
 ### Pistols
-* Makarov
-* Sig P220 Series
-* Colt 1911
-* Tokarev
+* Makarov (9x18 or .380)
+* Sig P220 Series (9x19)
+* Colt 1911 (.45 ACP)
+* Tokarev (7.62x25)
 ### Shotguns
 * couple from different areas around world
 * mix of single-shot break-action, double-barrel, and pump
@@ -19,11 +19,10 @@
 * maybe lever action
 * individual shell reload system
 ### Bolt-Action Rifles
-* Mosin
-* Remington M700
-* Kar98
-* Springfield 1903
-* Lee Enfield (SMLE MK3)
+* Mosin (7.62x54R)
+* Remington M700 (7.62x51mm)
+* Kar98 (7.92x57mm Mauser)
+* Springfield 1903 (7.62x51mm)
 ### Rifles
 * AR-15
 * AK (5.45)
