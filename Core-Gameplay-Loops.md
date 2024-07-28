@@ -5,9 +5,22 @@ Health reflects the players overall physical wellness. Simple HP system.
 Bleeds pull directly from HP
 ## [Hunger](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Player#hunger)
 Hunger needs to be maintained, otherwise stat de-buffs will apply, gradually getting worse
-Ties in with Cooking system
+* Ties in with Cooking system
+* Can only eat cooked food
+  * Placeholder for getting sick
 ## [Hydration](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Player#hydration)
 Hydration needs to be maintained, otherwise stat de-buffs will apply, gradually getting worse
+* Water can be stored in Water Containers and a Cooking Pot
+* Water has 2 Modifiers
+  * Dirty
+    * Represents dirt and sediment suspended in liquid
+    * Removed through Water Cleaning process
+  * Unsanitary
+    * Represents any microbes or pathogens living in liquid
+    * Removed through Water Purifying process
+* Water can have 1 or both modifiers
+* Water can only be drank if no modifiers present
+  * Placeholder for getting sick
 ## [Sleep](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Player#sleep)
 Sleep needs to be maintained, otherwise stat de-buffs will apply, gradually getting worse
 
