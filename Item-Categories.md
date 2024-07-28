@@ -1,4 +1,9 @@
 # Weapon
+* Pistol
+* Shotgun
+* Bolt-Action Rifle
+* Rifle
+* SMG
 # Medical
 * Bleed Stops
 * Health Kits
@@ -14,5 +19,6 @@
 # Tools
 # Misc
 Players can tag misc items as either junk or loot. Works like a favorite system.
-* Junk
-Test
+* Animal Hides
+* Wood Materials
+  * Firewood
