@@ -11,20 +11,21 @@ Hydration needs to be maintained, otherwise stat de-buffs will apply, gradually 
 ## [Sleep](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Player#sleep)
 Sleep needs to be maintained, otherwise stat de-buffs will apply, gradually getting worse
 
-# Cooking
-Cooking System based on flag checks for recipes.
+# [Cooking](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Cooking)
+Cooking System for maintaining Hunger and Hydration.
+Ties into Campfire System
 Possible Checks are:
 * Needs Fire
 * Needs Pot
 * Needs Stand
 * Needs Grate
 # Crafting
-Crafting System based on flag checks for recipes.
-Ties in to Campfire system
+Crafting System for .
 Possible Checks are:
 * Needed Tool:
 * Special Crafting Table
 # Campfire
+* Ties into Cooking System
 1. Craft Environmental Item (Cooking Fire)
 2. (Optional) Add Cooking Stand
 3. (Optional) Add Cooking Grate
