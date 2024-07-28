@@ -2,7 +2,13 @@
 Aspects of the player characters health the player has to maintain to live
 ## [Health](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Player#health)
 Health reflects the players overall physical wellness. Simple HP system.
-Bleeds pull directly from HP
+### Bleeds
+* Cut
+  * Represents scrape or cut that's not serious
+  * Stopped with Bandage or Suture Kit
+* Laceration
+  * Represents large, serious wound that is bleeding profusely.
+  * Stopped with Tourniquet or Suture Kit
 ## [Hunger](https://github.com/sanger-rheinsford/2D_Inventory_Adventure/wiki/Player#hunger)
 Hunger needs to be maintained, otherwise stat de-buffs will apply, gradually getting worse
 * Ties in with Cooking system
