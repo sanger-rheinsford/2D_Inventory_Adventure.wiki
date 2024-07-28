@@ -44,4 +44,4 @@ Can hunt for animals in zone, or set trap to check later (12-24 in game hours to
   * Hunt
   * Trap
 # Camping/Shelter
-Storage and sit-in base building system.
+Storage and sit-in base building system. (Later Development. Just noting for now)
