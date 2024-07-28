@@ -39,7 +39,7 @@ Possible Checks are:
 * Needs Stand
 * Needs Grate
 # Crafting
-Crafting System for .
+Crafting System
 Possible Checks are:
 * Needed Tool:
 * Special Crafting Table
