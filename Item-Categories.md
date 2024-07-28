@@ -22,3 +22,8 @@ Players can tag misc items as either junk or loot. Works like a favorite system.
 * Animal Hides
 * Wood Materials
   * Firewood
+# Environmental Items
+* Cooking Fires
+* Sleeping Items
+* Special Crafting
+  * Crafting station for specific recipes. Recipes only visible while at station
